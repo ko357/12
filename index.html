@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>عيد حب سعيد يا ياسمين 💛</title>
+
+  <style>
+    :root {
+            --cream: #FFFDF5;
+            --soft-pink: #FCE4EC;
+            --gold: #D4AF37;
+            --deep-gold: #B8860B;
+            --warm-gray: #5D4037;
+            --accent-pink: #F06292;
+        }
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: var(--cream);
+            color: var(--warm-gray);
+            overflow-x: hidden;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .hero-bg {
+            background: radial-gradient(circle at top right, var(--soft-pink), transparent),
+                        radial-gradient(circle at bottom left, #fff, transparent);
+            background-color: var(--cream);
+        }
+        .gold-gradient-text {
+            background: linear-gradient(to right, var(--gold), var(--deep-gold));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .btn-surprise {
+            background: linear-gradient(45deg, var(--accent-pink), #f06292);
+            box-shadow: 0 10px 25px rgba(240, 98, 146, 0.3);
+            transition: all 0.3s ease;
+        }
+        .btn-surprise:active {
+            transform: scale(0.95);
+        }
+        .heart {
+            position: fixed;
+            top: -10vh;
+            pointer-events: none;
+            animation: fall linear forwards;
+            z-index: 100;
+        }
+        @keyframes fall {
+            to { transform: translateY(110vh) rotate(360deg); }
+        }
+        .floating { animation: float 4s ease-in-out infinite; }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        /* Mobile-First Text Adjustments */
+        .responsive-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+        @media (min-width: 768px) {
+            .responsive-text {
+                font-size: 1.8rem;
+                line-height: 2;
+            }
+        }
+  </style>
+
+  
+</head>
+<body>
+  <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+
+
+
+    <!-- Hero Section -->
+    <header class="hero-bg min-h-screen flex flex-col items-center justify-center text-center p-6 relative">
+        <div class="text-5xl md:text-6xl mb-6 floating">
+            💖 🌸 ✨ 🌼 🕊️
+        </div>
+        <h1 class="text-4xl md:text-7xl font-bold mb-6 gold-gradient-text">عيد حب سعيد يا ياسمين 💛</h1>
+        <div class="max-w-4xl bg-white/50 backdrop-blur-sm p-6 md:p-12 rounded-[2rem] md:rounded-[3rem] shadow-sm border border-white relative">
+            <p class="responsive-text text-right whitespace-pre-line font-light">
+                يا ياسمين، النهاردة يوم كله دفء وفرح، وعايز أقولك قد إيه وجودك في حياتي بيخلي كل حاجة أحلى.  
+                كل ضحكة ضحكناها سوا، كل كلمة حكيناها، أنا ممتن ليكي جدًا.  
+                وجودك في حياتي مش بس مجرد صديقة، أنتِ زي أختي بالظبط.  
+                أنتي من أجمل الناس اللي قلبي بيحتفظ بيهم 💛
+            </p>
+        </div>
+    </header>
+
+    <!-- Surprise Section -->
+    <section class="py-20 px-6 text-center bg-white/30" id="surprise">
+        <div class="max-w-2xl mx-auto">
+            <h2 class="text-3xl font-bold mb-6">مفاجأة ليكي 🎁</h2>
+            <p class="text-lg mb-10 text-gray-600">اضغطي على الزر وشوفي الرسالة المخفية..</p>
+            
+            <button onclick="revealSurprise()" id="surpriseBtn" class="btn-surprise text-white px-12 py-4 rounded-full text-xl font-bold shadow-lg">
+                اضغطي للمفاجأة 💝
+            </button>
+
+            <div id="surpriseMessage" class="hidden mt-10 bg-white p-8 md:p-12 rounded-[2.5rem] shadow-xl border border-gold/10 animate-fade-in">
+                <p class="text-2xl md:text-3xl leading-relaxed font-bold text-pink-600 mb-4">
+                    يا ياسمين، أنتي مش بس صديقة..
+                </p>
+                <p class="text-lg md:text-2xl leading-loose">
+                    أنتي زي أختي بالظبط! 💛<br>
+                    شكراً لضحكتك، لدعمك، وكونك جزء من أيامي.<br>
+                    أتمنى دايمًا نضحك ونفرح مع بعض.<br>
+                    <span class="gold-text block mt-4 italic font-bold">كل يوم معاكي هو عيد ❤️</span>
+                </p>
+                <div class="mt-6 text-4xl">✨🌸💖</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final Footer -->
+    <footer class="py-16 px-6 text-center hero-bg border-t border-pink-100">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl md:text-5xl font-bold gold-gradient-text mb-8">شكرًا ليكي يا ياسمين 💛</h2>
+            <div class="text-lg md:text-2xl leading-loose space-y-4 font-light">
+                <p>عيد حب سعيد لكل شخص غالي علينا.</p>
+                <p class="text-2xl md:text-4xl font-bold mt-6 text-pink-500">أحبك زي أختي بالظبط! 💛</p>
+            </div>
+            <div class="mt-12 text-xs opacity-40">بكل مودة ✨ 2026</div>
+        </div>
+    </footer>
+
+  <script>
+    function createHeart() {
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            heart.innerHTML = ['❤️', '💖', '💛', '🌸', '✨'][Math.floor(Math.random() * 5)];
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = Math.random() * 2 + 3 + 's';
+            heart.style.fontSize = Math.random() * 10 + 20 + 'px';
+            document.body.appendChild(heart);
+            setTimeout(() => heart.remove(), 5000);
+        }
+
+        function revealSurprise() {
+            const msg = document.getElementById('surpriseMessage');
+            const btn = document.getElementById('surpriseBtn');
+            msg.classList.remove('hidden');
+            btn.classList.add('hidden');
+            
+            const interval = setInterval(createHeart, 150);
+            setTimeout(() => clearInterval(interval), 5000);
+            
+            setTimeout(() => {
+                msg.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }, 100);
+        }
+  </script>
+</body>
+</html>
